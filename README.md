@@ -1,4 +1,6 @@
 # Kaplumbağayla Yıldız Çizme (yildiz_py)
+`turtlesim` üzerinde kaplumbağayı `(3.0, 3.0)` konumuna ve `0°` yönüne götürüp `kenar` parametresine göre 5 köşeli yıldız çizen ROS 2 Python düğümüdür. 
+Çizime başlamadan önce `/clear` servisi çağrılır.
 
 ## Derleme
 cd ~/ros2_ws
